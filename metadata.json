@@ -1,0 +1,7 @@
+{
+  "name": "Bravocoder",
+  "description": "A highly polished, gamified programming learning application that teaches coding through levels, monsters, and an AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
